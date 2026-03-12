@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>刁嘉鸿 | 川西自驾师 & 生活美学家</title>
+    <style>
+        /* 全局样式重置 */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+            color: #333;
+            line-height: 1.6;
+            background-color: #f9f9f9;
+        }
+
+        /* 导航栏 */
+        nav {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            background-color: rgba(0, 0, 0, 0.7);
+            padding: 15px 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            z-index: 1000;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: #fff;
+            text-decoration: none;
+        }
+
+        .nav-links a {
+            color: #fff;
+            text-decoration: none;
+            margin-left: 30px;
+            font-size: 1rem;
+            transition: color 0.3s;
+        }
+
+        .nav-links a:hover {
+            color: #ff6b6b;
+        }
+
+        /* 首页 - Hero Section */
+        .hero {
+            height: 100vh;
+            background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('图2.jpg'); /* 请将 '图2.jpg' 替换为你保存的图片文件名 */
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: #fff;
+            padding-top: 60px;
+        }
+
+        .hero h1 {
+            font-size: 3rem;
+            margin-bottom: 10px;
+        }
+
+        .hero h2 {
+            font-size: 1.5rem;
+            font-weight: normal;
+            margin-bottom: 20px;
+            letter-spacing: 2px;
+        }
+
+        .hero p {
+            font-size: 1.1rem;
+            max-width: 600px;
+            margin-bottom: 30px;
+        }
+
+        .btn {
+            background-color: #ff6b6b;
+            color: #fff;
+            padding: 12px 30px;
+            border: none;
+            border-radius: 25px;
+            font-size: 1rem;
+            cursor: pointer;
+            transition: background 0.3s;
+            text-decoration: none;
+        }
+
+        .btn:hover {
+            background-color: #e05a5a;
+        }
+
+        /* 关于我 */
+        .about {
+            padding: 100px 5%;
+            background-color: #fff;
+        }
+
+        .about h2 {
+            text-align: center;
+            font-size: 2.5rem;
+            margin-bottom: 50px;
+            color: #333;
+        }
+
+        .about-content {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .about-img {
+            flex: 1;
+            padding-right: 50px;
+            text-align: center;
+        }
+
+        .about-img img {
+            width: 100%;
+            max-width: 400px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        }
+
+        .about-text {
+            flex: 1;
+            padding-left: 50px;
+        }
+
+        .about-text h3 {
+            font-size: 1.8rem;
+            margin-bottom: 20px;
+            color: #333;
+        }
+
+        .about-text p {
+            font-size: 1.1rem;
+            margin-bottom: 20px;
+            color: #555;
+        }
+
+        .highlight {
+            color: #ff6b6b;
+            font-weight: bold;
+        }
+
+        /* 生活志 */
+        .portfolio {
+            padding: 100px 5%;
+            background-color: #f4f4f4;
+        }
+
+        .portfolio h2 {
+            text-align: center;
+            font-size: 2.5rem;
+            margin-bottom: 50px;
+            color: #333;
+        }
+
+        .portfolio-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .portfolio-item {
+            background-color: #fff;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+            transition: transform 0.3s;
+        }
+
+        .portfolio-item:hover {
+            transform: translateY(-10px);
+        }
+
+        .portfolio-item img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        .portfolio-item h3 {
+            text-align: center;
+            font-size: 1.2rem;
+            padding: 15px;
+            color: #333;
+        }
+
+        /* 页脚 */
+        footer {
+            text-align: center;
+            padding: 20px;
+            background-color: #333;
+            color: #fff;
+            font-size: 0.9rem;
+        }
+
+        /* 响应式设计 */
+        @media (max-width: 768px) {
+            .about-content {
+                flex-direction: column;
+                text-align: center;
+            }
+            .about-img, .about-text {
+                flex: none;
+                width: 100%;
+                padding: 0 20px;
+            }
+            .about-text {
+                margin-top: 30px;
+            }
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+            .hero h2 {
+                font-size: 1.2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- 导航栏 -->
+    <nav>
+        <a href="#" class="logo">刁嘉鸿</a>
+        <div class="nav-links">
+            <a href="#home">首页</a>
+            <a href="#about">关于我</a>
+            <a href="#portfolio">生活志</a>
+        </div>
+    </nav>
+
+    <!-- 首页 -->
+    <section id="home" class="hero">
+        <h1>刁嘉鸿</h1>
+        <h2>川西自驾师 | 外卖消灭者</h2>
+        <p>让风景净化心灵，自由解放灵魂</p>
+        <p>我是刁嘉鸿，一个生于千禧年的探索者。从乐山出发，用车轮丈量川西的每一寸土地；在方寸阳台，用绿植构建微缩的自然宇宙。这里记录着我的旅途见闻与生活热爱，欢迎同频的你。</p>
+        <a href="#about" class="btn">探索我的故事</a>
+    </section>
+
+    <!-- 关于我 -->
+    <section id="about" class="about">
+        <h2>关于我</h2>
+        <div class="about-content">
+            <div class="about-img">
+                <!-- 请将 '图1.jpg' 替换为你保存的图片文件名 -->
+                <img src="图1.jpg" alt="刁嘉鸿在川西">
+            </div>
+            <div class="about-text">
+                <h3>我是刁嘉鸿</h3>
+                <p>一个在乐山市中区长大的00后，我的生活哲学是“在路上”与“在生活里”。</p>
+                <p><strong class="highlight">川西自驾师：</strong>我的车轮印刻在川西的山路上。无论是寻找那一片最美的格桑花海，还是追逐贡嘎山的第一缕晨光，我都乐于分享最接地气的自驾攻略和避坑指南。</p>
+                <p><strong class="highlight">阳台造景者：</strong>我相信生活需要仪式感。从春天播种的一颗向日葵种子，到夏天盛放的洋甘菊与郁金香，再到四季常青的薄荷与番茄，我在阳台上复刻了大自然的奇迹。</p>
+                <p><strong class="highlight">生活玩家：</strong>我的爱好广泛且杂食。闲暇时，我会画几笔涂鸦，弹一段吉他，或者研究如何用简单的器具做一杯好喝的咖啡。骑着自行车穿梭在城市的老街，或是沉浸在游戏的世界里放松身心，都是我热爱生活的方式。</p>
+                <a href="#portfolio" class="btn">查看我的生活志</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 生活志 -->
+    <section id="portfolio" class="portfolio">
+        <h2>我的生活志</h2>
+        <div class="portfolio-grid">
+            <!-- 请将 '图3.jpg' 替换为你保存的图片文件名 -->
+            <div class="portfolio-item">
+                <img src="图3.jpg" alt="种植日记">
+                <h3>种植日记</h3>
+            </div>
+            <div class="portfolio-item">
+                <img src="图3.jpg" alt="种植日记">
+                <h3>种植日记</h3>
+            </div>
+            <div class="portfolio-item">
+                <img src="图3.jpg" alt="种植日记">
+                <h3>种植日记</h3>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer>
+        <p>&copy; 2026 刁嘉鸿. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
